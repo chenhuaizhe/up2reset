@@ -491,6 +491,21 @@ code {
   color: var(--ink);
 }
 
+.foot-badges {
+  margin-top: 1rem;
+}
+
+.foot-badges a {
+  display: inline-block;
+  line-height: 0;
+}
+
+.foot-badges img {
+  display: block;
+  width: 232px;
+  height: auto;
+}
+
 @media (max-width: 840px) {
   .hero,
   .split,
