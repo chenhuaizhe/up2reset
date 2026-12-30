@@ -480,6 +480,8 @@ code {
   display: flex;
   flex-wrap: wrap;
   gap: 0.8rem 1.1rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .foot a {
@@ -511,6 +513,10 @@ code {
   .split,
   .plans {
     grid-template-columns: 1fr;
+  }
+
+  .foot nav {
+    flex-basis: 100%;
   }
 
   .beats li {
